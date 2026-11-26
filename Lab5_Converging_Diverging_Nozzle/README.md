@@ -2,6 +2,8 @@
 
 Axisymmetric turbulent (k-ω SST) air flow through a de Laval nozzle with an outlet pressure of 0.7369 atm. Two inlet total pressures, two solvers and dynamic mesh adaptation were compared. Converged when the inlet–outlet mass imbalance stays at about 10⁻⁶ kg/s.
 
+Lab instructions (CCFD): [Lab 5 manual](https://ccfd.github.io/courses/momp_lab05_EN.html)
+
 Report: [Lab5_Converging_Diverging_Nozzle_Report.pdf](Lab5_Converging_Diverging_Nozzle_Report.pdf)
 
 ## Cases

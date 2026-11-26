@@ -2,6 +2,8 @@
 
 Laminar water flow over a backward-facing step at Re = 230 (based on the step height), solved four times to see how the mesh and the convection scheme affect the result. The inlet has a parabolic velocity profile set with a UDF (U<sub>mean</sub> = 0.023 m/s, U<sub>max</sub> = 0.0345 m/s).
 
+Lab instructions (CCFD): [Lab 2 manual](https://ccfd.github.io/courses/momp_lab02_EN.html)
+
 Report: [Lab2_Backward_Facing_Step_Report.pdf](Lab2_Backward_Facing_Step_Report.pdf)
 
 ## Cases

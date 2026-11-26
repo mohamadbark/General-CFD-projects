@@ -2,6 +2,8 @@
 
 Turbulent water flow through a sudden pipe expansion (D<sub>inlet</sub> = 0.0788 m → D = 0.1524 m, Re<sub>D</sub> ≈ 200 000), solved as 2D axisymmetric with the standard k-ε model and compared with experimental data.
 
+Lab instructions (CCFD): [Lab 3 manual](https://ccfd.github.io/courses/momp_lab03_EN.html)
+
 Report: [Lab3_Stepped_Pipe_k-epsilon_Report.pdf](Lab3_Stepped_Pipe_k-epsilon_Report.pdf)
 
 ## Cases
